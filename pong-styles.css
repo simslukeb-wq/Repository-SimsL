@@ -13,10 +13,12 @@ body {
   border: 5px solid black;
   left: 0;
   position: absolute;
-  background-image: url("neuro.png");
-  background-size: cover;
-}
 
+  background-image: url("./WW1-Trench-Map-Assets-battle-map-Banner-Large.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
 #left-paddle {
   background-color: yellow;
   left: 10px;
